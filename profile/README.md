@@ -4,13 +4,13 @@ O webBudget é um sistema livre e de código aberto para você organizar as suas
 
 ### Sobre o projeto
 
-O projeto nasceu em 2008 como uma aplicação desktop em Java Swing. Depois evoluiu para uma aplicação web em JSF, e a versão 3 é a última versão estável, que continua disponível [aqui](https://github.com/arthurgregorio/web-budget).
+O projeto nasceu em 2008 como uma aplicação desktop em Java Swing. Depois evoluiu para uma aplicação web em JSF, e a versão 3 continua num repositório próprio, o [arthurgregorio/web-budget](https://github.com/arthurgregorio/web-budget).
 
 A versão 4 é uma reconstrução completa, que atualiza a arquitetura e abre espaço para recursos novos. Na primeira fase, ela foi desenvolvida em dois repositórios, `back-end` e `front-end`, que hoje estão arquivados. O desenvolvimento agora acontece num único **monorepo**, o [web-budget/monorepo](https://github.com/web-budget/monorepo), com o server e o client lado a lado.
 
 ### Tecnologias
 
-Das versões anteriores, que usavam JSF e PrimeFaces e nos serviram bem por muitos anos, ficou a simplicidade. A versão 4 está sendo reconstruída com uma pilha mais moderna:
+Das versões anteriores, que usavam JSF e PrimeFaces e nos serviram bem por muitos anos, ficou a simplicidade. A versão 4 foi reconstruída com uma pilha mais moderna:
 
 - Kotlin e Spring Boot 4
 - jOOQ e Liquibase
@@ -19,16 +19,17 @@ Das versões anteriores, que usavam JSF e PrimeFaces e nos serviram bem por muit
 
 ### Versões e pré-lançamentos
 
-A versão 4 está em fase `alpha`. As versões `alpha` **não geram release nem imagem Docker**: quem quiser experimentá-las compila o código, seguindo o guia [Compilar a partir do código-fonte](https://github.com/web-budget/monorepo/wiki/Compilar-do-codigo-fonte). Para um uso estável, a versão 3 continua sendo a indicada.
+A versão 4 sai em release candidates (`v4.0.0-rc1`, `v4.0.0-rc2`...) até o `v4.0.0`. Cada versão é uma [release do GitHub](https://github.com/web-budget/monorepo/releases), com as imagens Docker `ghcr.io/web-budget/server` e `ghcr.io/web-budget/client`, e se instala com o compose do [web-budget/docker](https://github.com/web-budget/docker), seguindo o guia [Instalação com Docker](https://github.com/web-budget/monorepo/wiki/Instalacao-com-Docker). Para rodar a `main` ainda não lançada, veja [Compilar a partir do código-fonte](https://github.com/web-budget/monorepo/wiki/Compilar-do-codigo-fonte).
 
 ### Links
 
 - [Site](https://webbudget.com.br/)
 - [Código da versão 4 (monorepo)](https://github.com/web-budget/monorepo)
 - [Documentação (wiki)](https://github.com/web-budget/monorepo/wiki)
+- [Instalação com Docker](https://github.com/web-budget/monorepo/wiki/Instalacao-com-Docker)
 - [Como compilar a partir do código-fonte](https://github.com/web-budget/monorepo/wiki/Compilar-do-codigo-fonte)
 - [Quadro de planejamento da versão 4](https://github.com/orgs/web-budget/projects/7)
-- [Versão 3, antiga e estável](https://github.com/arthurgregorio/web-budget)
+- [Versão 3](https://github.com/arthurgregorio/web-budget)
 
 ### Quer contribuir?
 
