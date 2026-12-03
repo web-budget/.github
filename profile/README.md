@@ -17,13 +17,16 @@ Das versões anteriores, que usavam JSF e PrimeFaces e nos serviram bem por muit
 - Vue 3 e TypeScript
 - PostgreSQL 18
 
-### Versões e pré-lançamentos
+### Versões
 
-A versão 4 sai em release candidates (`v4.0.0-rc1`, `v4.0.0-rc2`...) até o `v4.0.0`. Cada versão é uma [release do GitHub](https://github.com/web-budget/monorepo/releases), com as imagens Docker `ghcr.io/web-budget/server` e `ghcr.io/web-budget/client`, e se instala com o compose do [web-budget/docker](https://github.com/web-budget/docker), seguindo o guia [Instalação com Docker](https://github.com/web-budget/monorepo/wiki/Instalacao-com-Docker). Para rodar a `main` ainda não lançada, veja [Compilar a partir do código-fonte](https://github.com/web-budget/monorepo/wiki/Compilar-do-codigo-fonte).
+A versão 4 foi lançada no `v4.0.0`. Cada versão é uma [release do GitHub](https://github.com/web-budget/monorepo/releases), com as imagens Docker `ghcr.io/web-budget/server` e `ghcr.io/web-budget/client` (a `latest` aponta para a última versão lançada), e se instala com o compose do [web-budget/docker](https://github.com/web-budget/docker), seguindo o guia [Instalação com Docker](https://github.com/web-budget/monorepo/wiki/Instalacao-com-Docker). Versões futuras podem ter pré-lançamentos (`-rcN`), publicados como prerelease, para teste. Para rodar a `main` ainda não lançada, veja [Compilar a partir do código-fonte](https://github.com/web-budget/monorepo/wiki/Compilar-do-codigo-fonte).
+
+Para experimentar sem instalar, use a [demonstração](https://demo.webbudget.com.br), com dados de exemplo.
 
 ### Links
 
 - [Site](https://webbudget.com.br/)
+- [Demonstração](https://demo.webbudget.com.br)
 - [Código da versão 4 (monorepo)](https://github.com/web-budget/monorepo)
 - [Documentação (wiki)](https://github.com/web-budget/monorepo/wiki)
 - [Instalação com Docker](https://github.com/web-budget/monorepo/wiki/Instalacao-com-Docker)
